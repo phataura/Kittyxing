@@ -1,0 +1,12 @@
+main img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+}
+
+.carousel-item img {
+  width: 100%;
+  height: 360px;
+  object-fit: cover;
+}
